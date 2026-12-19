@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Eyez" parent="Theme.MaterialComponents.Light" />
+</resources>

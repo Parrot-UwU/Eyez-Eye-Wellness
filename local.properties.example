@@ -1,0 +1,6 @@
+# Copy to local.properties (git-ignored) and fill in. All optional.
+sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+# Daily email backup (leave blank to disable). Use a Gmail App Password, never your real password.
+BACKUP_SENDER_EMAIL=
+BACKUP_SENDER_PASSWORD=
+BACKUP_RECIPIENT_EMAIL=
